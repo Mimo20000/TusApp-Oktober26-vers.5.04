@@ -1,0 +1,251 @@
+[{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229c7"
+	},
+	"id": "fabian-galau",
+	"name": "Fabian GALAU",
+	"position": "TW",
+	"status": "Verletzt",
+	"jersey_number": 1,
+	"email": "mimo2@gmx.net",
+	"birthdate": "1997-08-01",
+	"has_password": false,
+	"avatar_file_id": "F543bf97e841b47",
+	"spieler_id": null
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229c8"
+	},
+	"id": "lukas-schwarz",
+	"name": "Lukas SCHWARZ",
+	"position": "TW",
+	"status": "Aktiv",
+	"jersey_number": null,
+	"email": "TEST_lukas@example.com",
+	"birthdate": "1995-01-15",
+	"has_password": false
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229c9"
+	},
+	"id": "dennis-kl",
+	"name": "Dennis KL",
+	"position": "RL",
+	"status": "Aktiv",
+	"jersey_number": null,
+	"email": null,
+	"birthdate": "1990-05-14",
+	"has_password": false,
+	"avatar_file_id": null,
+	"spieler_id": null
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229ca"
+	},
+	"id": "filip-la",
+	"name": "Filip LA",
+	"position": "LA",
+	"status": "Aktiv",
+	"jersey_number": null,
+	"email": null,
+	"birthdate": null,
+	"has_password": false,
+	"push_token": "ExpoPushToken[TEST]",
+	"password_hash": "$2b$12$xUhhdATNHEWvzYK9Q01S9Osf3XnspXLqXPpd0hwbaA1WmHahfjjim",
+	"spieler_id": null
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229cb"
+	},
+	"id": "tim-wild",
+	"name": "Tim WILD",
+	"position": "RA",
+	"status": "Aktiv",
+	"jersey_number": null,
+	"email": null,
+	"birthdate": null,
+	"has_password": false
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229cc"
+	},
+	"id": "ralf-stehlin",
+	"name": "Ralf STEHLIN",
+	"position": "RM",
+	"status": "Verletzt",
+	"jersey_number": null,
+	"email": null,
+	"birthdate": null,
+	"has_password": false
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229cd"
+	},
+	"id": "michael-moser",
+	"name": "Michael MOSER",
+	"position": "Coach",
+	"status": "Aktiv",
+	"jersey_number": 99,
+	"email": "moser2000@web.de",
+	"birthdate": "1976-10-31",
+	"has_password": false,
+	"avatar_file_id": "Ff30c9b69883f48",
+	"spieler_id": "DE123456",
+	"password_hash": "$2b$12$9JbbhReTWSQ0OxtzeRcxHOgtAk/BAt0DGZoB4SY6PrWXgA20KaI0W"
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229ce"
+	},
+	"id": "juliann-baeuerle",
+	"name": "Juliann BÄUERLE",
+	"position": "RM",
+	"status": "Aktiv",
+	"jersey_number": null,
+	"email": null,
+	"birthdate": null,
+	"has_password": false
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229cf"
+	},
+	"id": "michel-joerns",
+	"name": "Michel JÖRNS",
+	"position": "KL",
+	"status": "Aktiv",
+	"jersey_number": null,
+	"email": null,
+	"birthdate": null,
+	"has_password": false
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229d0"
+	},
+	"id": "phips-maurer",
+	"name": "Phips MAURER",
+	"position": "LA",
+	"status": "Aktiv",
+	"jersey_number": null,
+	"email": null,
+	"birthdate": null,
+	"has_password": false
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229d1"
+	},
+	"id": "florian-nn",
+	"name": "Florian NN",
+	"position": "RM",
+	"status": "Aktiv",
+	"jersey_number": null,
+	"email": null,
+	"birthdate": null,
+	"has_password": false
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229d2"
+	},
+	"id": "josh-ankermann",
+	"name": "Josh ANKERMANN",
+	"position": "RA",
+	"status": "Aktiv",
+	"jersey_number": 13,
+	"email": null,
+	"birthdate": null,
+	"has_password": false,
+	"password_hash": "$2b$12$S3cUOa2A9ma.SSX.AETM5u2g2I4TqNhefoe3Jd/MecUlw3c.0pv32",
+	"avatar_file_id": null,
+	"spieler_id": null
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229d3"
+	},
+	"id": "stefan-moser",
+	"name": "Stefan MOSER",
+	"position": "RM",
+	"status": "Aktiv",
+	"jersey_number": null,
+	"email": null,
+	"birthdate": null,
+	"has_password": false
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229d4"
+	},
+	"id": "thorsten-kirschling",
+	"name": "Thorsten KIRSCHLING",
+	"position": "RR",
+	"status": "Aktiv",
+	"jersey_number": null,
+	"email": null,
+	"birthdate": null,
+	"has_password": false
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229d5"
+	},
+	"id": "korinn-schuler",
+	"name": "Korinn SCHULER",
+	"position": "RL",
+	"status": "Inaktiv",
+	"jersey_number": null,
+	"email": null,
+	"birthdate": null,
+	"has_password": false
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229d6"
+	},
+	"id": "sascha-grins",
+	"name": "Sascha GRINS",
+	"position": "KL",
+	"status": "Aktiv",
+	"jersey_number": null,
+	"email": "sascha@test.de",
+	"birthdate": null,
+	"has_password": false,
+	"password_hash": "$2b$12$oEMl9xGvpORy95ssxw3zGuCdbtqv372v6vxrCeSzWyWluDqlS6XiG"
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229d7"
+	},
+	"id": "peter-hahner",
+	"name": "Peter HAHNER",
+	"position": "RA",
+	"status": "Verletzt",
+	"jersey_number": null,
+	"email": null,
+	"birthdate": null,
+	"has_password": false
+},
+{
+	"_id": {
+		"$oid": "6a66f012a184bc5fbe0229d8"
+	},
+	"id": "christoph-moser",
+	"name": "Christoph MOSER",
+	"position": "RL",
+	"status": "Aktiv",
+	"jersey_number": null,
+	"email": null,
+	"birthdate": null,
+	"has_password": false,
+	"avatar_file_id": null,
+	"spieler_id": null
+}]
+
