@@ -7,7 +7,7 @@ from db import client
 from seed import seed_if_empty
 from birthday import check_and_send_birthdays
 from reminders import check_and_send_rsvp_reminders
-from routers import attendance, chat, events, files, misc, players, stats, cashboxes, bwhv, carpool
+from routers import attendance, chat, events, files, misc, players, stats, cashboxes, bwhv, carpool, export
 from routers.cashboxes import seed_cashboxes_if_empty
 
 logging.basicConfig(level=logging.INFO)
@@ -26,6 +26,7 @@ api_router.include_router(files.router)
 api_router.include_router(cashboxes.router)
 api_router.include_router(bwhv.router)
 api_router.include_router(carpool.router)
+api_router.include_router(export.router)
 
 app.include_router(api_router)
 
