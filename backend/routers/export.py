@@ -7,8 +7,10 @@ Protected by a shared secret (EXPORT_TOKEN env var) because the payload
 contains password hashes. The response is a JSON array that `mongoimport`
 can read directly (--jsonArray).
 """
+import io
 import json
 import os
+import zipfile
 
 from fastapi import APIRouter, HTTPException, Query
 from fastapi.responses import Response
@@ -63,6 +65,41 @@ async def export_all(key: str = Query(...)):
         content=body,
         media_type="application/json",
         headers={"Content-Disposition": 'attachment; filename="tus_backup.json"'},
+    )
+
+
+@router.get("/avatars")
+async def export_avatars(key: str = Query(...)):
+    """All player avatar images bundled into one ZIP (named by player id)."""
+    import base64
+
+    _check(key)
+    ext_map = {
+        "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp",
+        "image/gif": "gif", "image/heic": "heic",
+    }
+    buf = io.BytesIO()
+    count = 0
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
+        players = await db.players.find({"avatar_file_id": {"$ne": None}}).to_list(length=None)
+        for p in players:
+            fid = p.get("avatar_file_id")
+            if not fid:
+                continue
+            f = await db.files.find_one({"id": fid})
+            if not f or not f.get("data_b64"):
+                continue
+            raw = base64.b64decode(f["data_b64"])
+            ext = ext_map.get(f.get("mime"), "jpg")
+            z.writestr(f"{p['id']}.{ext}", raw)
+            count += 1
+    if count == 0:
+        raise HTTPException(status_code=404, detail="No avatars found.")
+    buf.seek(0)
+    return Response(
+        content=buf.getvalue(),
+        media_type="application/zip",
+        headers={"Content-Disposition": 'attachment; filename="spieler_avatare.zip"'},
     )
 
 
