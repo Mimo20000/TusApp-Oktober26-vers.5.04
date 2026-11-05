@@ -60,6 +60,18 @@ async def export_all(key: str = Query(...)):
         for d in docs:
             d.pop("_id", None)
         out[col] = docs
+
+    # Integrated statistics (computed live from attendance + events + players).
+    # Both the full history ("all") and the current calendar year ("season").
+    from routers.stats import compute_stats
+    players = out["players"]
+    events = out["events"]
+    attendance = out["attendance"]
+    out["statistics"] = {
+        "all": compute_stats(players, events, attendance, "all"),
+        "season": compute_stats(players, events, attendance, "season"),
+    }
+
     body = json.dumps(out, ensure_ascii=False, indent=2, default=str)
     return Response(
         content=body,

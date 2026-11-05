@@ -13,7 +13,10 @@ async def get_stats(_current: CurrentPlayer, scope: str = "all"):
     players = await db.players.find({}, {"_id": 0}).to_list(500)
     events = await db.events.find({}, {"_id": 0}).to_list(500)
     att = await db.attendance.find({}, {"_id": 0}).to_list(5000)
+    return compute_stats(players, events, att, scope)
 
+
+def compute_stats(players, events, att, scope: str = "all"):
     now = datetime.now()
     cur_year = f"{now.year:04d}"
     cur_month_prefix = f"{now.year:04d}-{now.month:02d}"
