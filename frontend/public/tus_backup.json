@@ -4343,7 +4343,185 @@
       "cancelled": false
     }
   ],
-  "rsvps": [],
+  "attendance": [
+    {
+      "event_id": "T2",
+      "player_id": "christoph-moser",
+      "status": "zugesagt",
+      "updated_at": "2026-10-24T09:49:03.388078+00:00",
+      "driving": false,
+      "reason": null,
+      "beer": false
+    },
+    {
+      "event_id": "T1",
+      "player_id": "lukas-schwarz",
+      "driving": true
+    },
+    {
+      "event_id": "TR1",
+      "player_id": "filip-la",
+      "beer": true
+    },
+    {
+      "event_id": "T1",
+      "player_id": "josh-ankermann",
+      "reason": null,
+      "status": null,
+      "updated_at": "2026-10-12T09:42:07.885453+00:00",
+      "by_coach": false
+    },
+    {
+      "event_id": "TR1",
+      "player_id": "josh-ankermann",
+      "reason": null,
+      "status": "zugesagt",
+      "updated_at": "2026-08-22T06:40:21.192409+00:00"
+    },
+    {
+      "event_id": "TR5",
+      "player_id": "josh-ankermann",
+      "reason": null,
+      "status": "zugesagt",
+      "updated_at": "2026-08-22T06:41:23.088254+00:00"
+    },
+    {
+      "event_id": "T2",
+      "player_id": "josh-ankermann",
+      "reason": null,
+      "status": "zugesagt",
+      "updated_at": "2026-10-24T09:48:45.509417+00:00",
+      "driving": true,
+      "beer": false
+    },
+    {
+      "event_id": "T2",
+      "player_id": "michael-moser",
+      "reason": null,
+      "status": "zugesagt",
+      "updated_at": "2026-10-24T09:48:46.579513+00:00",
+      "driving": true
+    },
+    {
+      "event_id": "T2",
+      "player_id": "filip-la",
+      "reason": null,
+      "status": "zugesagt",
+      "updated_at": "2026-10-24T09:48:44.745495+00:00",
+      "driving": false,
+      "beer": false
+    },
+    {
+      "event_id": "T3",
+      "player_id": "filip-la",
+      "driving": false,
+      "beer": false,
+      "status": null
+    },
+    {
+      "event_id": "T5",
+      "player_id": "filip-la",
+      "driving": false,
+      "beer": false,
+      "status": null
+    },
+    {
+      "event_id": "T7",
+      "player_id": "filip-la",
+      "driving": false,
+      "beer": false,
+      "status": null
+    },
+    {
+      "event_id": "T2",
+      "player_id": "dennis-kl",
+      "driving": false,
+      "status": null,
+      "beer": false,
+      "reason": null,
+      "updated_at": "2026-09-11T11:07:39.183247+00:00"
+    },
+    {
+      "event_id": "T2",
+      "player_id": "fabian-galau",
+      "driving": false,
+      "status": "zugesagt",
+      "beer": false,
+      "reason": null,
+      "updated_at": "2026-10-24T09:48:43.787988+00:00"
+    },
+    {
+      "event_id": "T3",
+      "player_id": "dennis-kl",
+      "driving": false,
+      "beer": false,
+      "status": null
+    },
+    {
+      "event_id": "T5",
+      "player_id": "dennis-kl",
+      "driving": false,
+      "beer": false,
+      "status": null
+    },
+    {
+      "event_id": "T7",
+      "player_id": "dennis-kl",
+      "driving": false,
+      "beer": false,
+      "status": null
+    },
+    {
+      "event_id": "T7",
+      "player_id": "fabian-galau",
+      "driving": false,
+      "beer": false,
+      "status": null
+    },
+    {
+      "player_id": "filip-la",
+      "event_id": "T1",
+      "by_coach": false,
+      "reason": null,
+      "status": null,
+      "updated_at": "2026-10-12T09:47:40.835392+00:00"
+    },
+    {
+      "event_id": "T1",
+      "player_id": "sascha-grins",
+      "by_coach": false,
+      "reason": null,
+      "status": null,
+      "updated_at": "2026-10-12T09:54:06.173365+00:00"
+    },
+    {
+      "player_id": "sascha-grins",
+      "event_id": "TR11",
+      "by_coach": false,
+      "reason": null,
+      "status": null,
+      "updated_at": "2026-10-12T09:49:27.425519+00:00"
+    },
+    {
+      "player_id": "sascha-grins",
+      "event_id": "T2",
+      "reason": null,
+      "status": "zugesagt",
+      "updated_at": "2026-10-24T09:31:47.756753+00:00"
+    },
+    {
+      "event_id": "T3",
+      "player_id": "michael-moser",
+      "driving": true
+    },
+    {
+      "event_id": "T2",
+      "player_id": "lukas-schwarz",
+      "reason": null,
+      "status": "zugesagt",
+      "updated_at": "2026-10-24T09:49:05.180473+00:00"
+    }
+  ],
   "cashbox_payments": [],
   "carpools": [
     {
@@ -4496,6 +4674,68 @@
       "key": "bierwart",
       "email": "lj-sascha@web.de",
       "updated_by": "michael-moser"
+    }
+  ],
+  "reads": [
+    {
+      "conversation_id": "team",
+      "player_id": "lukas-schwarz",
+      "last_read": "2026-07-27T05:49:13.021938+00:00"
+    },
+    {
+      "conversation_id": "team",
+      "player_id": "filip-la",
+      "last_read": "2026-08-22T11:46:07.891877+00:00"
+    },
+    {
+      "conversation_id": "d:christoph-moser__lukas-schwarz",
+      "player_id": "lukas-schwarz",
+      "last_read": "2026-07-27T05:49:13.184975+00:00"
+    },
+    {
+      "conversation_id": "d:christoph-moser__lukas-schwarz",
+      "player_id": "christoph-moser",
+      "last_read": "2026-07-27T05:49:13.319501+00:00"
+    },
+    {
+      "conversation_id": "events",
+      "player_id": "josh-ankermann",
+      "last_read": "2026-10-24T09:31:27.366516+00:00"
+    },
+    {
+      "conversation_id": "events",
+      "player_id": "michael-moser",
+      "last_read": "2026-10-28T22:26:11.612784+00:00"
+    },
+    {
+      "conversation_id": "team",
+      "player_id": "michael-moser",
+      "last_read": "2026-10-24T09:48:31.705411+00:00"
+    },
+    {
+      "player_id": "josh-ankermann",
+      "conversation_id": "team",
+      "last_read": "2026-10-24T09:30:34.973292+00:00"
+    },
+    {
+      "conversation_id": "d:josh-ankermann__michael-moser",
+      "player_id": "michael-moser",
+      "last_read": "2026-10-14T20:09:24.477016+00:00"
+    },
+    {
+      "conversation_id": "events",
+      "player_id": "sascha-grins",
+      "last_read": "2026-10-24T09:31:59.778165+00:00"
+    },
+    {
+      "conversation_id": "events",
+      "player_id": "filip-la",
+      "last_read": "2026-09-14T14:10:12.417293+00:00"
+    },
+    {
+      "conversation_id": "d:dennis-kl__michael-moser",
+      "player_id": "michael-moser",
+      "last_read": "2026-09-14T13:48:50.478538+00:00"
     }
   ]
 }

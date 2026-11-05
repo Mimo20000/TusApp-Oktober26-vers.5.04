@@ -51,8 +51,8 @@ async def export_all(key: str = Query(...)):
     """Everything in ONE JSON file: {collection_name: [docs...]}."""
     _check(key)
     collections = [
-        "players", "events", "rsvps", "cashbox_payments",
-        "carpools", "messages", "cashboxes", "settings",
+        "players", "events", "attendance", "cashbox_payments",
+        "carpools", "messages", "cashboxes", "settings", "reads",
     ]
     out = {}
     for col in collections:
@@ -106,7 +106,7 @@ async def export_avatars(key: str = Query(...)):
 @router.get("/{collection}")
 async def export_collection(collection: str, key: str = Query(...)):
     """Generic export of any collection (events, rsvps, cashbox_payments, carpools, messages)."""
-    allowed = {"events", "rsvps", "cashbox_payments", "carpools", "messages", "cashboxes", "settings"}
+    allowed = {"events", "attendance", "rsvps", "cashbox_payments", "carpools", "messages", "cashboxes", "settings", "reads"}
     if collection not in allowed:
         raise HTTPException(status_code=404, detail="Unknown collection.")
     return await _dump(collection, f"{collection}_export.json", key)
