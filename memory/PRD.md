@@ -108,7 +108,14 @@ German handball team app: player roster, trainings & match dates with confirm/de
 - [x] **Kassen-Export (teilen)**: Button „Übersicht teilen" in der Kasse (nur Verwalter) erzeugt einen Text (offen & bezahlt gesamt + pro Spieler) und öffnet das OS-Teilen-Menü via `react-native Share`. (`app/(tabs)/zahlungen.tsx shareOverview`)
 - Verifiziert: Backend curl (Paid-DM erstellt, settle-month count/total + 400/403-Guards), Frontend-Screenshots (Teilen-Button + Abhaken-Buttons). Testdaten sauber zurückgesetzt.
 
-## Implemented (2026-10-24)
+## E-Mail-Versand (2026-10, Passwort-Reset & RSVP-Reminder)
+- [x] **E-Mail auf Emergent Managed Resend umgestellt** (`email_service.py`). Kein eigener Resend-Key/Absender mehr nötig: sendet über den Emergent-Proxy `POST https://integrations.emergentagent.com/api/v1/email/send` mit `X-Email-Key` (`EMERGENT_EMAIL_KEY`) + `from_name` (`EMAIL_FROM_NAME="TuS Oberhausen II"`). Guardrail-Gate `_assert_safe_email` auf jedem Send. Betrifft `send_reset_code` (Passwort vergessen) und `send_rsvp_reminder`. Getestet: Proxy liefert 202 + Mail-ID an echte Adressen; fake `@test.de` → 422 „undeliverable_recipient" (erwartet). Kompletter Reset-Flow (Code anfordern → falscher/ richtiger Code → neues Passwort + Auto-Login) end-to-end grün. ALT: `RESEND_API_KEY`/`SENDER_EMAIL` werden nicht mehr genutzt.
+
+## Fixed (2026-10, Export & Icon)
+- [x] **App-Icon zurück auf rotes TuS-Logo** (statt blaues Emergent-„e"). `icon.png`/`adaptive-icon.png`/`favicon.png`/`splash-image.png` + PWA-Icons neu aus `tus-logo.jpg` generiert (roter Hintergrund `#C22520`). Android `adaptiveIcon.backgroundColor` + Splash auf `#C22520`. Version auf **5.0.6** (app.json, buildNumber, versionCode 506, Login-Anzeige, SW/Manifest).
+- [x] **Datenexport-Router** `routers/export.py` (Secret via `EXPORT_TOKEN`): `GET /api/export/players` (inkl. password_hash), `/api/export/events`, `/api/export/all` (alle Collections inkl. `attendance` + integrierter `statistics` {all, season}), `/api/export/avatars` (ZIP), `/api/export/{collection}`. Hinweis: Anwesenheiten liegen in Collection **`attendance`** (nicht `rsvps`). Statistik wird live aus `attendance`+`events`+`players` berechnet (`routers/stats.py compute_stats`).
+
+
 - [x] **Version 5.0.4** (app.json version, iOS buildNumber, Android versionCode 504, Login-Anzeige).
 - [x] **Expo SDK 57 → 58 Upgrade** (RN 0.86→0.88, React 19.2→19.3, Reanimated 3→4 + worklets, gesture-handler 3, screens 4, expo-router 58). `yarn expo install expo@^58` + `--fix`; expo-doctor 20/20; Web-Bundle OK. Fix: `expo-splash-screen` auf benannte Importe umgestellt. Frontend-Regression (iteration_17): 10/10 Kernflüsse grün.
 - [x] **Fix Chip-Collapse (SDK-58-Regression)**: `src/ui.tsx` Chips-ScrollView bekam `flexGrow:0, flexShrink:0` (Filter-Chips auf Termine/Kader waren auf 0 px zusammengefallen). Verifiziert.
