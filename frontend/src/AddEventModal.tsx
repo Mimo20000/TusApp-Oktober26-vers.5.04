@@ -314,7 +314,7 @@ export default function AddEventModal({ visible, onClose, onCreated, event }: Pr
                 )}
               </Pressable>
 
-              {isEdit && !event?.cancelled ? (
+              {isEdit ? (
                 <Pressable
                   testID="cancel-event"
                   style={[styles.cancelBtn, cancelling && { opacity: 0.6 }]}
@@ -325,8 +325,10 @@ export default function AddEventModal({ visible, onClose, onCreated, event }: Pr
                     <ActivityIndicator color={colors.error} />
                   ) : (
                     <>
-                      <Ionicons name="close-circle-outline" size={18} color={colors.error} />
-                      <Text style={styles.cancelText}>Termin absagen</Text>
+                      <Ionicons name="trash-outline" size={18} color={colors.error} />
+                      <Text style={styles.cancelText}>
+                        {type === "Spiel" ? "Spiel löschen" : "Termin löschen"}
+                      </Text>
                     </>
                   )}
                 </Pressable>

@@ -111,6 +111,7 @@ async def cancel_event(event_id: str, _coach: CoachPlayer):
     await notify_event({**ev, "cancelled": True}, "Termin abgesagt")
     await db.events.delete_one({"id": event_id})
     await db.attendance.delete_many({"event_id": event_id})
+    await db.carpools.delete_many({"event_id": event_id})
     return {"ok": True, "deleted": True}
 
 

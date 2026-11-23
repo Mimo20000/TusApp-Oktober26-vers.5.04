@@ -1,8 +1,8 @@
 {
   "id": "Mimos App",
-  "name": "Tus2 by Mimo 5.0.6",
+  "name": "Tus2 by Mimo 5 final",
   "short_name": "Mimo",
-  "description": "Team-Verwaltung tus 2 – Version 5.0.6",
+  "description": "Team-Verwaltung tus 2 – Version 5 final",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
