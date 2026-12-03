@@ -173,6 +173,8 @@ def send_rsvp_reminder(email: str, name: str, event: dict, hours_left: int) -> N
         urgency = "🚨 Nur noch wenige Stunden – bitte JETZT abstimmen"
     elif hours_left <= 24:
         urgency = f"⏰ In {hours_left} Stunden geht's los"
+    elif hours_left > 48:
+        urgency = f"📅 In {round(hours_left / 24)} Tagen ist der nächste Termin"
     else:
         urgency = f"📅 In {hours_left} Stunden ist der nächste Termin"
 
@@ -190,7 +192,7 @@ def send_rsvp_reminder(email: str, name: str, event: dict, hours_left: int) -> N
       <p>Bitte öffne die App und tippe auf <strong>Zusagen</strong> oder <strong>Absagen</strong>,
          damit dein Team planen kann.</p>
       <p style="color:#8A8A8E;font-size:12px;margin-top:24px">
-         Diese Erinnerung wird alle drei Stunden versendet, bis du abgestimmt hast oder der Termin beginnt.
+         Du bekommst höchstens 4 Erinnerungen pro Termin (4 Tage, 2 Tage, 1 Tag und 6 Stunden vorher), nie nachts.
          Sobald du geantwortet hast, hört sie automatisch auf.
       </p>
     </div>

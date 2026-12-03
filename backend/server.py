@@ -1,3 +1,4 @@
+import asyncio
 import logging
 
 from fastapi import APIRouter, FastAPI
@@ -6,7 +7,7 @@ from starlette.middleware.cors import CORSMiddleware
 from db import client
 from seed import seed_if_empty
 from birthday import check_and_send_birthdays
-from reminders import check_and_send_rsvp_reminders
+from reminders import reminder_loop
 from routers import attendance, chat, events, files, misc, players, stats, cashboxes, bwhv, carpool, export
 from routers.cashboxes import seed_cashboxes_if_empty
 
@@ -44,7 +45,7 @@ async def startup():
     await seed_if_empty()
     await seed_cashboxes_if_empty()
     await check_and_send_birthdays()
-    await check_and_send_rsvp_reminders()
+    app.state.reminder_task = asyncio.create_task(reminder_loop())
 
 
 @app.on_event("shutdown")

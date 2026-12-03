@@ -122,3 +122,4 @@ German handball team app: player roster, trainings & match dates with confirm/de
 - [x] **Coach-Login repariert**: `michael-moser.password_hash` auf Wunsch des Nutzers entfernt → Coach legt beim nächsten Login ein neues Passwort selbst fest (Hinweis: echte E-Mail eintragen für Passwort-Wiederherstellung). Login-System selbst war intakt (401 = falsches Passwort), kein Code-Bug.
 - SDK-Upgrades sind NIE automatisch — immer bewusster manueller Schritt (Breaking Changes möglich).
 - Spiele/Termine im Bearbeiten-Dialog jetzt eindeutig löschbar ('Spiel löschen'/'Termin löschen'), inkl. Fahrgemeinschaften. Versionstext: 'Version 5 final'.
+- Abstimm-Erinnerungen: E-Mail max. 4x pro Termin (96h/48h/24h/6h vorher), nie 22-8 Uhr (Berlin), Hintergrund-Loop alle 10 Min (reminders.py). Zusätzlich Chat-DM vom Trainer (position=Coach) an nicht abgestimmte Spieler an den 3 Tagen vorher, täglich 12 Uhr.
